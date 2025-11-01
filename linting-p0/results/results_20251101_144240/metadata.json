@@ -1,0 +1,17 @@
+{
+    "date": "2025-11-01T14:42:41.147763",
+    "dataset": "iris.csv",
+    "models": [
+        "Random Forest",
+        "SVM"
+    ],
+    "preprocessing": [
+        "StandardScaler"
+    ],
+    "evaluation_metrics": [
+        "accuracy",
+        "classification_report",
+        "confusion_matrix",
+        "cross_validation"
+    ]
+}
